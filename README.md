@@ -8,7 +8,7 @@
 🛡️ My background is in cybersecurity, and I'm expanding into fullstack development,
  and AI/LLM engineering.
 
-👨‍💻 Some of my projects are live at https://mynameisnnamdi.netlify.app
+👨‍💻 Some of my projects are live at https://peter-ileh.vercel.app/
 
 ✍️ I write articles regularly at techbrosis.netlify.app
 
